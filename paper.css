@@ -1,0 +1,76 @@
+@page {size: 612pt 792pt; margin: 37pt 54pt 51pt;
+ @bottom-left {content:"WONG     /     THE PARKING SPOT PROBLEM";color:#526976; font:600 7.4pt Inter, Arial, sans-serif; letter-spacing: .7pt;}
+ @bottom-right {content:counter(page,decimal-leading-zero); color:#0c6966; font:600 9pt Inter, Arial, sans-serif;}
+}
+* {box-sizing:border-box}
+body {margin:0; color:#142f41; font:11.6pt/1.35 Charter, Georgia, serif; font-variant-ligatures:none; hyphens:none}
+section {break-before:page}
+section:first-child {break-before:auto}
+header {display:flex;justify-content:space-between;color:#0a6966; font:650 8pt Inter,Arial,sans-serif;letter-spacing:1.18pt;text-transform:uppercase;border-bottom:1pt solid #146961;padding-bottom:8pt;margin-bottom:17pt}
+header span {color:#526976;letter-spacing:.8pt}
+h1,h2,h3,p,ul,figure,dl,dd {margin:0}
+h1 {font: bold 31pt/1.06 Charter, Georgia,serif;letter-spacing:-.6pt;margin:23pt 0 12pt}
+h1 small {font: 19.4pt/1.16 Charter,Georgia,serif;display:block;letter-spacing:-.15pt;margin-top:6pt}
+.author {font: 520 9.55pt Inter,Arial,sans-serif; margin: 15pt 0 23pt; color:#0b6663}
+h2 {font: bold 23pt/1.09 Charter,Georgia,serif;letter-spacing:-.35pt; margin:0 0 10pt}
+h3 {font: 660 10.5pt/1.3 Inter,Arial,sans-serif; color:#09635f;margin:14pt 0 4pt}
+p {margin-bottom:7pt} b,strong {font-weight:700}
+.lead {font: 13.1pt/1.31 Charter,Georgia,serif;margin-bottom:12pt}
+.tiny,.note,.legend,.caption,dt {font: 9pt/1.4 Inter,Arial,sans-serif;color:#496371}
+.tiny {font-size:8.4pt}
+.note {margin:6pt 0 9pt}
+.caption {margin:12pt 0 6pt;color:#163449;font-size:9.5pt;font-weight:620}
+.caption b {color:#087169;font-size:8.2pt;text-transform:uppercase;letter-spacing:.5pt;margin-right:7pt}
+table {border-collapse:collapse;font:9.05pt/1.22 Inter,Arial,sans-serif; font-variant-numeric:tabular-nums; width:100%; border-bottom: .8pt solid #75969d}
+td,th {white-space:nowrap;padding:2.65pt 3pt;text-align:right}
+th {color:#184057;background:#e5eeef; font-size:8.25pt;font-weight:650;padding:4pt 3pt}
+tr:nth-child(even) {background:#f4f7f8}
+tr.mark {background:#dff0eb;color:#0b4d4c;font-weight:620}
+tr.line {border-top:.7pt solid #a1b7bf}
+td:first-child,th:first-child,.two td:nth-child(2),.two th:nth-child(2){text-align:left}
+.tight td {font-size:8.8pt; padding:2pt 2.6pt}
+.dense td {font-size:8.55pt;padding:1.65pt 2.55pt}
+.dense th,.tight th {font-size:8.1pt;padding:3.3pt 2.55pt}
+figure {margin:13pt 0 8pt}
+svg {width:100%;display:block;height:auto}
+figcaption {margin:0 0 4pt}
+.call {margin:13pt 0 8pt;border-left:2.4pt solid #15766c;background:#edf5f3; padding:9pt 13pt; font-size:11.6pt;line-height:1.34}
+.front .abstract {font:12.2pt/1.36 Charter,Georgia,serif}
+.front .tiny {border-top:.65pt solid #b3c4c9;padding-top:7pt;margin-top:12pt}
+dt {color:#0a6762;font-weight:650;font-size:9.5pt;float:left; clear:left;padding-top:1.5pt}
+dl {border-top:.8pt solid #aac4c8;padding-top:8pt;margin:10pt 0}
+dd {margin:0 0 7pt 91pt;padding-bottom:7pt;border-bottom:.6pt solid #d4e1e3;font-size:11.25pt;line-height:1.30}
+.eq {font: 560 10pt/1.35 Inter,Arial,sans-serif; color:#075b58; text-align:center; margin:9pt 0}
+.refs p {font-size:10.6pt; padding-left:13pt; text-indent:-13pt; margin-bottom:5pt;line-height:1.22}
+a {color:#08645f;text-decoration:none}
+code {font-size:9pt}
+header {font:600 8pt/1.14 Inter,Arial,sans-serif;letter-spacing:.82pt; margin-bottom:14pt}
+.author {font:500 9.7pt/1.3 Inter,Arial,sans-serif}
+h3 {font:600 10.5pt/1.25 Inter,Arial,sans-serif;margin:11pt 0 4pt}
+h1 small {font-size:19.6pt;line-height:1.21}
+body {font-size:11.25pt;line-height:1.31}
+.caption {margin:10pt 0 5pt;font-weight:600}
+.note {font-size:8.8pt;line-height:1.33}
+figure {margin:10pt 0 7pt}
+.lead {font-size:12.65pt;line-height:1.28}
+h2 {font-size:22pt}
+td {padding:2.15pt 3pt}
+.tight td {padding:1.75pt 2.6pt}
+.dense td {padding:1.45pt 2.55pt}
+.eq {font:500 9.65pt/1.38 Inter,Arial,sans-serif;}
+section:nth-child(3) .note {font-size:8.55pt;}
+section:nth-child(3) p {font-size:10.75pt}
+section:nth-child(4) svg {width:92%;margin:auto}
+section:nth-child(8) svg {width:87%;margin:auto}
+section:nth-child(10) svg {width:87%;margin:auto}
+section:nth-child(10) .lead {font-size:12pt;}
+section:nth-child(10) p {font-size:10.7pt}
+section:nth-child(10) p.note {font-size:8.6pt}
+section:nth-child(13) p {font-size:10.9pt;}
+
+section:nth-child(8) p:not(.note) {font-size:10.8pt}
+section:nth-child(8) svg {width:83%}
+section:nth-child(13) p.note {font-size:8.7pt}
+section:nth-child(14) .refs p {font-size:10.6pt;margin-bottom:5.8pt}
+section:nth-child(12) p {line-height:1.4}
+section:nth-child(12) h3 {margin-top:14pt}

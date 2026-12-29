@@ -1,0 +1,9 @@
+{
+  "title": "The Parking Spot Problem: Idle-Cash Reserve Policy, Rate-Regime Sensitivity, and Implementation Friction in Multi-Strategy ETF Portfolios (2018-2026)",
+  "author": "Cody Wong",
+  "byline": "Cody Wong | Independent Quantitative Research, New York, NY | December 28, 2026",
+  "abstract": "An equity reversal rule left 84.0% of its capital unused on average in 2023-2026. Investing that balance in SHY, an exchange-traded fund holding short Treasury bonds, instead of zero-interest cash raised annualized growth from 5.33% to 7.75%. The same change cost 4.28 percentage points in 2022. We hold the equity signals fixed and trace the difference through reserve returns, reinvestment and trading costs. In a portfolio split equally between reversal and cross-asset momentum, the full-sample gain was 0.43 percentage points a year at 8 basis points per round trip. Its paired 95% bootstrap interval ran from -0.13 to 1.01 points. A trailing-return filter avoided most of the 2022 loss but gave up part of the recovery. The reserve belongs in the strategy specification: its return can change the verdict on an unchanged trading rule.",
+  "disclosure": "AI disclosure: OpenAI Codex helped design and implement the analysis, run checks, draft and revise the manuscript, and build the figures and tables. Market observations come only from the frozen Alpaca file.",
+  "keywords": "ETF portfolios; cash management; short-term reversal; Treasury ETFs; return attribution; transaction costs; stationary bootstrap",
+  "jel": "G11, G12, G14, C58"
+}
